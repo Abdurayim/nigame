@@ -1,5 +1,6 @@
 'use strict';
 const ui=[
+["niGame (nigame.uz, НиГейм) — o‘yinlar va o‘yin yaratish sayti.","niGame (nigame.uz) is a website of classroom games and a game maker.","niGame (nigame.uz, НиГейм, Нигейм) — сайт игр и конструктор игр для уроков."],
 ["Boshlang‘ich sinf o‘qituvchilari uchun interaktiv o‘yinlar","Interactive games for primary school teachers","Интерактивные игры для учителей начальных классов"],
 ["niGame — 1–4-sinf darslari uchun didaktik o‘yinlar yaratadigan bepul onlayn platforma. Ro‘yxatdan o‘tish shart emas.","niGame is a free online tool for making learning games for grades 1–4. No sign-up needed.","niGame — бесплатный онлайн-конструктор дидактических игр для 1–4 классов. Регистрация не нужна."],
 ["Tayyor o‘yinni tanlang yoki o‘zingiz yarating, so‘ng uni havola yoki QR kod orqali o‘quvchilarga yuboring.","Pick a ready-made game or build your own, then send it to students with a link or QR code.","Выберите готовую игру или создайте свою и отправьте её ученикам по ссылке или QR-коду."],

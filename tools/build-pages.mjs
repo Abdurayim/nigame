@@ -27,12 +27,12 @@ const typeNames = { uz: sandbox.formats, en: pairs.map(p => p[0]), ru: pairs.map
 
 const meta = {
   uz: {
-    title: 'niGame — boshlang‘ich sinf uchun interaktiv o‘yinlar yaratish',
+    title: 'niGame — o‘yin yaratish: boshlang‘ich sinf uchun interaktiv o‘yinlar',
     description: 'Boshlang‘ich sinf o‘qituvchilari uchun bepul o‘yin yaratish platformasi: viktorina, juftini top, rost yoki yolg‘on va boshqalar. Ro‘yxatdan o‘tmasdan, havola va QR kod bilan ulashing.',
     locale: 'uz_UZ', level: 'Boshlang‘ich sinf (1–4-sinf)'
   },
   ru: {
-    title: 'niGame — конструктор интерактивных игр для начальной школы',
+    title: 'niGame (НиГейм) — конструктор интерактивных игр для начальной школы',
     description: 'Бесплатный конструктор дидактических игр для учителей начальных классов: викторины, найди пару, правда или ложь и другие. Без регистрации, делитесь по ссылке и QR-коду.',
     locale: 'ru_RU', level: 'Начальная школа (1–4 классы)'
   },
@@ -51,6 +51,7 @@ function head(l) {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
     name: 'niGame',
+    alternateName: ['nigame', 'nigame.uz', 'НиГейм', 'Нигейм', 'NiGame'],
     url,
     description: m.description,
     inLanguage: l,
