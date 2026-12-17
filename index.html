@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+try{document.documentElement.dataset.theme=localStorage.getItem('nigame.theme')||localStorage.getItem('nimage.theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}
+</script>
+<title>niGame — Boshlang‘ich sinf o‘yinlari</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="shell bar">
+<button class="logo" data-page="all" aria-label="niGame bosh sahifa"><svg viewBox="0 0 58 50" width="49" aria-hidden="true"><g transform="rotate(-9 29 25)" stroke="#302354" stroke-linejoin="round" stroke-width="2.6"><path fill="#8659ff" d="M4 34Q7 8 17 8Q29 11 41 8Q51 8 54 34C56 47 47 48 38 37H20C10 48 2 47 4 34Z"/><path d="M12 22h10m-5-5v10" stroke="white" stroke-width="4" stroke-linecap="round"/><circle cx="39" cy="23" r="3.2" stroke="none" fill="#ffdd55"/><circle cx="45" cy="17" r="3.2" stroke="none" fill="#ff9bc0"/><path d="M25 27q4 6 9 0" fill="none" stroke-linecap="round"/></g></svg>ni<span>Game</span></button>
+<nav><button data-page="all"><i data-icon="layout-grid"></i>O‘yinlar</button><button data-page="mine"><i data-icon="folder"></i>Mening o‘yinlarim</button><button data-page="saved"><i data-icon="bookmark"></i>Saqlanganlar</button></nav>
+<div class="tools"><label class="langMenu"><span id="shortLang" aria-hidden="true"></span><select id="language" aria-label="Til / Язык / Language"><option value="uz">O‘zbekcha</option><option value="ru">Русский</option><option value="en">English</option></select></label><button id="theme"></button><button id="help" title="Yordam" aria-label="Yordam"><i data-icon="circle-help"></i></button><button class="primary" id="create"><i data-icon="plus"></i>O‘yin yaratish</button></div>
+</div></header>
+<main class="shell">
+<section id="hero">
+<div><h1>Har bir darsni<br><em>o‘yinga aylantiring!</em></h1>
+<p>Boshlang‘ich sinflar uchun interaktiv o‘yinlar yarating<br class="wide"> yoki tayyor o‘yinlardan foydalaning.</p>
+<button id="random"><i data-icon="dices"></i>Tasodifiy o‘yin</button></div>
+<img src="star.svg" alt="">
+</section>
+<section class="catalog">
+<div class="quick"><select id="formatFilter" aria-label="O‘yin turi"><option value="">Barcha o‘yin turlari</option></select><button id="loadGame"><i data-icon="upload"></i> O‘yinni ochish</button><button id="reports"><i data-icon="list-checks"></i> Natijalar</button></div>
+<div class="line"><h2 id="heading">Tayyor o‘yinlar</h2><label class="search"><i data-icon="search"></i><input id="search" type="search" placeholder="O‘yin qidirish..." aria-label="O‘yin qidirish"></label></div>
+<div class="line filters"><div id="subjects"></div><label class="grade"><i data-icon="graduation-cap"></i><select id="grade" aria-label="Sinf"><option value="">Barcha sinflar</option></select><i data-icon="chevron-down"></i></label></div>
+<div id="cards"></div><button id="more" class="soft" hidden>Yana ko‘rsatish</button>
+</section>
+</main>
+<footer class="credits">
+  <div class="shell creditRow">
+    <div class="byline">
+      <img src="author.jpg" alt="Olimova Nigora Safar qizi" width="76" height="76" loading="lazy" decoding="async">
+      <div><span>niGame muallifi</span><strong>Olimova Nigora Safar qizi</strong></div>
+    </div>
+    <small>© 2026 Olimova Nigora Safar qizi<br>Barcha huquqlar himoyalangan.</small>
+  </div>
+</footer>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+<div id="toast" role="status"></div>
+<script src="icons.js"></script><script src="games.js"></script><script src="locale.js"></script><script src="app.js"></script>
+<script src="share.js"></script>
+</body></html>
