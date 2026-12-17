@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" data-page-lang="en">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--seo-->
+<title>niGame — create interactive games for primary school</title>
+<meta name="description" content="Free game maker for primary school teachers: quizzes, match pairs, true or false, memory cards and more. No sign-up. Share with students by link or QR code.">
+<link rel="canonical" href="https://nigame.uz/en/">
+<link rel="alternate" hreflang="uz" href="https://nigame.uz/">
+<link rel="alternate" hreflang="ru" href="https://nigame.uz/ru/">
+<link rel="alternate" hreflang="en" href="https://nigame.uz/en/">
+<link rel="alternate" hreflang="x-default" href="https://nigame.uz/">
+<meta name="theme-color" content="#7242e8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="Nunito.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="niGame">
+<meta property="og:title" content="niGame — create interactive games for primary school">
+<meta property="og:description" content="Free game maker for primary school teachers: quizzes, match pairs, true or false, memory cards and more. No sign-up. Share with students by link or QR code.">
+<meta property="og:url" content="https://nigame.uz/en/">
+<meta property="og:image" content="https://nigame.uz/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="uz_UZ">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"niGame","url":"https://nigame.uz/en/","description":"Free game maker for primary school teachers: quizzes, match pairs, true or false, memory cards and more. No sign-up. Share with students by link or QR code.","inLanguage":"en","applicationCategory":"EducationalApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"UZS"},"educationalLevel":"Primary school (grades 1–4)","audience":{"@type":"EducationalAudience","educationalRole":"teacher"},"author":{"@type":"Person","name":"Olimova Nigora Safar qizi"},"image":"https://nigame.uz/og-en.png"}</script>
+<!--/seo-->
+<script>
+try{var P=document.documentElement.dataset.pageLang,Q=new URLSearchParams(location.search).get('lang'),S=null;try{S=localStorage.getItem('niGame.lang')}catch(e){}
+var G=/^(uz|ru|en)$/.test(Q)?Q:(P==='uz'&&/^(ru|en)$/.test(S)?S:P);
+if(G!==P)location.replace(location.pathname.replace(/(?:(?:ru|en)\/)?(?:index\.html)?$/,'')+(G==='uz'?'':G+'/')+location.hash)}catch(e){}
+try{document.documentElement.dataset.theme=localStorage.getItem('nigame.theme')||localStorage.getItem('nimage.theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="shell bar">
+<button class="logo" data-page="all" aria-label="niGame home"><svg viewBox="0 0 58 50" width="49" aria-hidden="true"><g transform="rotate(-9 29 25)" stroke="#302354" stroke-linejoin="round" stroke-width="2.6"><path fill="#8659ff" d="M4 34Q7 8 17 8Q29 11 41 8Q51 8 54 34C56 47 47 48 38 37H20C10 48 2 47 4 34Z"/><path d="M12 22h10m-5-5v10" stroke="white" stroke-width="4" stroke-linecap="round"/><circle cx="39" cy="23" r="3.2" stroke="none" fill="#ffdd55"/><circle cx="45" cy="17" r="3.2" stroke="none" fill="#ff9bc0"/><path d="M25 27q4 6 9 0" fill="none" stroke-linecap="round"/></g></svg>ni<span>Game</span></button>
+<nav><button data-page="all"><i data-icon="layout-grid"></i>Games</button><button data-page="mine"><i data-icon="folder"></i>My games</button><button data-page="saved"><i data-icon="bookmark"></i>Saved</button></nav>
+<div class="tools"><label class="langMenu"><span id="shortLang" aria-hidden="true"></span><select id="language" aria-label="Til / Язык / Language"><option value="uz">O‘zbekcha</option><option value="ru">Русский</option><option value="en">English</option></select></label><button id="theme"></button><button id="help" title="Help" aria-label="Help"><i data-icon="circle-help"></i></button><button class="primary" id="create"><i data-icon="plus"></i>Create game</button></div>
+</div></header>
+<main class="shell">
+<section id="hero">
+<div><h1>Turn every lesson<br><em>into a game!</em></h1>
+<p>Create interactive games for primary school<br class="wide"> or start with a ready-made activity.</p>
+<button id="random"><i data-icon="dices"></i>Random game</button></div>
+<img src="star.svg" alt="">
+</section>
+<section class="catalog">
+<div class="quick"><select id="formatFilter" aria-label="Game type"><option value="">All game types</option></select><button id="loadGame"><i data-icon="upload"></i> Open game</button><button id="reports"><i data-icon="list-checks"></i> Results</button></div>
+<div class="line"><h2 id="heading">Ready-to-play games</h2><label class="search"><i data-icon="search"></i><input id="search" type="search" placeholder="Search games…" aria-label="Search games"></label></div>
+<div class="line filters"><div id="subjects"></div><label class="grade"><i data-icon="graduation-cap"></i><select id="grade" aria-label="Grade"><option value="">All grades</option></select><i data-icon="chevron-down"></i></label></div>
+<div id="cards"></div><button id="more" class="soft" hidden>Show more</button>
+</section>
+<section class="about">
+<h2>Interactive games for primary school teachers</h2>
+<p>niGame is a free online tool for making learning games for grades 1–4. No sign-up needed.</p>
+<p>Pick a ready-made game or build your own, then send it to students with a link or QR code.</p>
+<p>Game types for math, language arts, science, English and logic:</p>
+<!--types-->
+<ul><li>Quiz</li><li>Match pairs</li><li>True or false</li><li>Spin the wheel</li><li>Memory cards</li><li>Drag and drop</li><li>Hidden numbers</li><li>Flashcards</li><li>Build a word</li><li>Type the answer</li><li>Put in order</li></ul>
+<!--/types-->
+<p class="langLinks"><a href="./" hreflang="uz" lang="uz">O‘zbekcha</a> · <a href="ru/" hreflang="ru" lang="ru">Русский</a> · <a href="en/" hreflang="en" lang="en">English</a></p>
+</section>
+</main>
+<footer class="credits">
+  <div class="shell creditRow">
+    <div class="byline">
+      <img src="author.jpg" alt="Olimova Nigora Safar qizi" width="76" height="76" loading="lazy" decoding="async">
+      <div><span>Creator of niGame</span><strong>Olimova Nigora Safar qizi</strong></div>
+    </div>
+    <small>© 2026 Olimova Nigora Safar qizi<br>All rights reserved.</small>
+  </div>
+</footer>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+<div id="toast" role="status"></div>
+<script src="icons.js"></script><script src="games.js"></script><script src="locale.js"></script><script src="app.js"></script>
+<script src="share.js"></script>
+</body></html>

@@ -1,5 +1,9 @@
 'use strict';
 const ui=[
+["Boshlang‘ich sinf o‘qituvchilari uchun interaktiv o‘yinlar","Interactive games for primary school teachers","Интерактивные игры для учителей начальных классов"],
+["niGame — 1–4-sinf darslari uchun didaktik o‘yinlar yaratadigan bepul onlayn platforma. Ro‘yxatdan o‘tish shart emas.","niGame is a free online tool for making learning games for grades 1–4. No sign-up needed.","niGame — бесплатный онлайн-конструктор дидактических игр для 1–4 классов. Регистрация не нужна."],
+["Tayyor o‘yinni tanlang yoki o‘zingiz yarating, so‘ng uni havola yoki QR kod orqali o‘quvchilarga yuboring.","Pick a ready-made game or build your own, then send it to students with a link or QR code.","Выберите готовую игру или создайте свою и отправьте её ученикам по ссылке или QR-коду."],
+["Matematika, ona tili, tabiiy fanlar, ingliz tili va mantiq uchun o‘yin turlari:","Game types for math, language arts, science, English and logic:","Типы игр по математике, родному языку, естествознанию, английскому и логике:"],
 ["niGame muallifi","Creator of niGame","Автор niGame"],
 ["Barcha huquqlar himoyalangan.","All rights reserved.","Все права защищены."],
 ["niGame — Boshlang‘ich sinf o‘yinlari","niGame — Primary school games","niGame — Игры для начальной школы"],
@@ -195,10 +199,8 @@ const ui=[
 ["-karta"," • Card"," • Карта"],
 ["O‘zgarishlar saqlanmagan. Chiqasizmi?","Discard unsaved changes?","Выйти без сохранения?"]];
 const picker=document.getElementById('language');
-let lang='uz';
-try{lang=localStorage.getItem('niGame.lang')||lang}catch{}
-const requested=new URLSearchParams(location.search).get('lang');
-if(['ru','uz','en'].includes(requested))lang=requested;
+// Each language has its own page (/, /ru/, /en/) so search engines can index it.
+let lang=document.documentElement.dataset.pageLang||'uz';
 if(!['ru','uz','en'].includes(lang))lang='uz';
 picker.value=lang;
 document.getElementById('create').title=LTitle();
@@ -207,10 +209,8 @@ document.getElementById('shortLang').textContent=lang.toUpperCase();
 document.documentElement.lang=lang;
 picker.onchange=()=>{
   try{localStorage.setItem('niGame.lang',picker.value)}catch{}
-  const url=new URL(location.href);
-  url.searchParams.set('lang',picker.value);
-  url.hash='';
-  location.replace(url.href);
+  const root=location.pathname.replace(/(?:(?:ru|en)\/)?(?:index\.html)?$/,'');
+  location.assign(root+(picker.value==='uz'?'':picker.value+'/'));
 };
 const L=(uz,en,ru)=>lang==='en'?en:lang==='ru'?ru:uz;
 const words=new Map(ui.map(row=>[row[0],L(...row)]));

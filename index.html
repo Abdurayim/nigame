@@ -1,12 +1,40 @@
 <!doctype html>
-<html lang="uz">
+<html lang="uz" data-page-lang="uz">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!--seo-->
+<title>niGame — boshlang‘ich sinf uchun interaktiv o‘yinlar yaratish</title>
+<meta name="description" content="Boshlang‘ich sinf o‘qituvchilari uchun bepul o‘yin yaratish platformasi: viktorina, juftini top, rost yoki yolg‘on va boshqalar. Ro‘yxatdan o‘tmasdan, havola va QR kod bilan ulashing.">
+<link rel="canonical" href="https://nigame.uz/">
+<link rel="alternate" hreflang="uz" href="https://nigame.uz/">
+<link rel="alternate" hreflang="ru" href="https://nigame.uz/ru/">
+<link rel="alternate" hreflang="en" href="https://nigame.uz/en/">
+<link rel="alternate" hreflang="x-default" href="https://nigame.uz/">
+<meta name="theme-color" content="#7242e8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="Nunito.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="niGame">
+<meta property="og:title" content="niGame — boshlang‘ich sinf uchun interaktiv o‘yinlar yaratish">
+<meta property="og:description" content="Boshlang‘ich sinf o‘qituvchilari uchun bepul o‘yin yaratish platformasi: viktorina, juftini top, rost yoki yolg‘on va boshqalar. Ro‘yxatdan o‘tmasdan, havola va QR kod bilan ulashing.">
+<meta property="og:url" content="https://nigame.uz/">
+<meta property="og:image" content="https://nigame.uz/og-uz.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"niGame","url":"https://nigame.uz/","description":"Boshlang‘ich sinf o‘qituvchilari uchun bepul o‘yin yaratish platformasi: viktorina, juftini top, rost yoki yolg‘on va boshqalar. Ro‘yxatdan o‘tmasdan, havola va QR kod bilan ulashing.","inLanguage":"uz","applicationCategory":"EducationalApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"UZS"},"educationalLevel":"Boshlang‘ich sinf (1–4-sinf)","audience":{"@type":"EducationalAudience","educationalRole":"teacher"},"author":{"@type":"Person","name":"Olimova Nigora Safar qizi"},"image":"https://nigame.uz/og-uz.png"}</script>
+<!--/seo-->
 <script>
+try{var P=document.documentElement.dataset.pageLang,Q=new URLSearchParams(location.search).get('lang'),S=null;try{S=localStorage.getItem('niGame.lang')}catch(e){}
+var G=/^(uz|ru|en)$/.test(Q)?Q:(P==='uz'&&/^(ru|en)$/.test(S)?S:P);
+if(G!==P)location.replace(location.pathname.replace(/(?:(?:ru|en)\/)?(?:index\.html)?$/,'')+(G==='uz'?'':G+'/')+location.hash)}catch(e){}
 try{document.documentElement.dataset.theme=localStorage.getItem('nigame.theme')||localStorage.getItem('nimage.theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}
 </script>
-<title>niGame — Boshlang‘ich sinf o‘yinlari</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -27,6 +55,17 @@ try{document.documentElement.dataset.theme=localStorage.getItem('nigame.theme')|
 <div class="line"><h2 id="heading">Tayyor o‘yinlar</h2><label class="search"><i data-icon="search"></i><input id="search" type="search" placeholder="O‘yin qidirish..." aria-label="O‘yin qidirish"></label></div>
 <div class="line filters"><div id="subjects"></div><label class="grade"><i data-icon="graduation-cap"></i><select id="grade" aria-label="Sinf"><option value="">Barcha sinflar</option></select><i data-icon="chevron-down"></i></label></div>
 <div id="cards"></div><button id="more" class="soft" hidden>Yana ko‘rsatish</button>
+</section>
+<section class="about">
+<h2>Boshlang‘ich sinf o‘qituvchilari uchun interaktiv o‘yinlar</h2>
+<p>niGame — 1–4-sinf darslari uchun didaktik o‘yinlar yaratadigan bepul onlayn platforma. Ro‘yxatdan o‘tish shart emas.</p>
+<p>Tayyor o‘yinni tanlang yoki o‘zingiz yarating, so‘ng uni havola yoki QR kod orqali o‘quvchilarga yuboring.</p>
+<p data-only="uz" lang="uz-Cyrl">Бошланғич синф ўқитувчилари учун интерактив ўйинлар, викторина ва дидактик ўйинлар яратинг.</p>
+<p>Matematika, ona tili, tabiiy fanlar, ingliz tili va mantiq uchun o‘yin turlari:</p>
+<!--types-->
+<ul><li>Viktorina</li><li>Juftini top</li><li>Rost yoki yolg‘on</li><li>Omad charxpalagi</li><li>Xotira kartalari</li><li>Sudrab joyla</li><li>Yashirin sonlar</li><li>Bilim kartalari</li><li>So‘z tuz</li><li>Javobni yoz</li><li>Tartibga sol</li></ul>
+<!--/types-->
+<p class="langLinks"><a href="./" hreflang="uz" lang="uz">O‘zbekcha</a> · <a href="ru/" hreflang="ru" lang="ru">Русский</a> · <a href="en/" hreflang="en" lang="en">English</a></p>
 </section>
 </main>
 <footer class="credits">

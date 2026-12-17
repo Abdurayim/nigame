@@ -1,6 +1,10 @@
 # niGame
 
-Use the language selector in the header for Uzbek, English or Russian. Shared game links open in the selected language. Teacher-written content stays in its original language.
+Each language has its own page: Uzbek at `/`, Russian at `/ru/`, English at `/en/`. The language selector switches between them. Old `?lang=` links still work and redirect. Shared game links open in the selected language. Teacher-written content stays in its original language.
+
+## Search engines
+
+`ru/index.html`, `en/index.html`, `sitemap.xml`, `robots.txt` and the head tags in `index.html` are generated. After editing `index.html`, `locale.js` or `games.js`, run `node tools/build-pages.mjs` and commit the results. Edit page titles and descriptions inside that script.
 
 Static HTML, CSS and JavaScript. No build step, API keys or backend. Keep the files together. All asset paths are relative.
 
